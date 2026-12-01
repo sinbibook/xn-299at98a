@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html.tpl-loading body {
+        opacity: 0;
+      }
+      body {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+    </style>
+    <script>
+      document.documentElement.classList.add('tpl-loading');
+      window.__tplReveal = function () {
+        document.documentElement.classList.remove('tpl-loading');
+      };
+      setTimeout(function () {
+        window.__tplReveal && window.__tplReveal();
+      }, 3000);
+    </script>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:type" content="website" />
+    <title data-page-title>제주 고산이랑 펜션 - 시설안내</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" type="text/css" href="styles/theme.css" />
+    <link rel="stylesheet" type="text/css" href="styles/reset.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <link rel="stylesheet" type="text/css" href="styles/popup.css" />
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+    <!-- Open Graph Meta Tags for Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="제주 고산이랑 펜션 - 시설안내" />
+  <meta property="og:description" content="제주도 제주시 한경면에 위치한 고산이랑 감성 숙소 펜션입니다. 핫플레이스 관광지가 근접해 있습니다." />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/31/DPRyZYWgq1FB.jpg" />
+  <meta property="og:url" content="https://xn--299at98a.com" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="제주 고산이랑 펜션 - 시설안내" />
+  <meta name="twitter:description" content="제주도 제주시 한경면에 위치한 고산이랑 감성 숙소 펜션입니다. 핫플레이스 관광지가 근접해 있습니다." />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2023/05/31/DPRyZYWgq1FB.jpg" />
+  <meta name="naver-site-verification" content="05f8cfb2db4d3caee8ddfb04d5b43bd8d8b3e59c" />
+  <meta name="google-site-verification" content="vZlQrAIb7RYlEYpLryVByhdjUjn3AhMPLklMZegQg-8" />
+</head>
+
+  <body oncontextmenu="return false;" onselectstart="return false" ondragstart="return false;">
+    <div id="wrap">
+      <div id="header-wrap"></div>
+
+      <div id="container">
+        <!-- 서브 히어로 -->
+        <div class="sub_visual_wide visual">
+          <div class="visual_box">
+            <div class="visual_txt">
+              <span data-property-name-en></span>
+              <strong data-special-name></strong>
+              <p>This place provides the best time for those who are staying</p>
+              <div class="sub_cate_wrap">
+                <ul data-special-nav></ul>
+              </div>
+            </div>
+            <div class="swiper-container">
+              <div class="swiper-wrapper" data-special-hero-slides></div>
+            </div>
+          </div>
+        </div>
+
+        <section id="content" class="sub_cont sub3_1 sub_special">
+          <div class="sub_cont">
+            <div class="title_box">
+              <p data-special-eyebrow></p>
+              <h3 data-special-name-en></h3>
+            </div>
+
+            <!-- 시설 이미지 슬라이더 (원본에는 sld_txt / img_box 가 없다) -->
+            <div class="sub_img_sld inner">
+              <div class="sld_box">
+                <div class="swiper-container">
+                  <div class="swiper-wrapper" data-special-gallery-slides></div>
+                </div>
+                <div class="swiper-button-next"><img src="images/common/arrow_right.png" alt="next" /></div>
+                <div class="swiper-button-prev"><img src="images/common/arrow_left.png" alt="prev" /></div>
+              </div>
+            </div>
+
+            <!-- 시설명 + 설명 -->
+            <div class="special_txt_box inner">
+              <strong data-special-heading></strong>
+              <div class="txt_box" data-special-description></div>
+            </div>
+
+            <!-- 장식 카피 (원본은 strong 이 빈 값) -->
+            <div class="main_txt main_txt_l">
+              <strong>&nbsp;</strong>
+              <p class="txt_transform" data-property-name-en></p>
+            </div>
+
+            <!-- 하단 SPECIAL 목록 (index 와 동일 마크업) -->
+            <div class="main_special inner">
+              <div class="special_in">
+                <div class="title_box">
+                  <h3 data-special-list-title></h3>
+                  <div class="img_mouse"><img src="data:," alt="" /></div>
+                  <p data-special-list-description></p>
+                </div>
+                <div class="special_menu">
+                  <div class="swiper-container">
+                    <div class="swiper-wrapper" data-special-list></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="footer-wrap"></div>
+    </div>
+
+    <div id="popup-container"></div>
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/image-helpers.js"></script>
+    <script src="js/preview-handler.js"></script>
+    <script src="js/data-mapper/core/base-mapper.js"></script>
+    <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
+    <script src="js/data-mapper/pages/facility-mapper.js"></script>
+    <script src="js/header-footer-loader.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/pages/facility.js"></script>
+    <script src="js/popup.js"></script>
+  </body>
+</html>
