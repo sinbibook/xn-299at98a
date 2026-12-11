@@ -105,7 +105,7 @@
     var about = this.getSection().about || {};
     var text = this.firstText(
       about.description,
-      this.getProperty().usageGuide,
+      this.stripChannelBlocks(this.getProperty().usageGuide), // ⚠️ usageGuide 뒤에 붙는 채널 문구 블록은 걷어낸다 (base-mapper stripChannelBlocks)
       this.getProperty().reservationGuide
     );
     setAllHtml('[data-reservation-info]', text ? this.nl2br(text) : '');
